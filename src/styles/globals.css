@@ -1,0 +1,94 @@
+/* Google Fonts @import fallback (in case preloading in index.html is bypassed) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap');
+
+:root {
+  --color-black: #0A0A0A;
+  --color-charcoal: #141414;
+  --color-surface: #1A1A1A;
+  --color-surface-2: #222222;
+  --color-gold: #C9A84C;
+  --color-gold-light: #E8D5A3;
+  --color-gold-dark: #8B6914;
+  --color-white: #F8F5EE;
+  --color-white-muted: rgba(248, 245, 238, 0.6);
+  --color-white-dim: rgba(248, 245, 238, 0.15);
+  
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Outfit', sans-serif;
+  --transition-base: all 0.3s ease;
+}
+
+/* Box-sizing Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  width: 100%;
+}
+
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-weight: 300;
+  line-height: 1.85;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Basic typography overrides */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 300;
+}
+
+p {
+  color: var(--color-white-muted);
+}
+
+em {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--color-gold);
+  font-weight: 300;
+}
+
+.section-title {
+  font-size: clamp(2.4rem, 4.5vw, 4rem);
+  font-weight: 300;
+  line-height: 1.25;
+  color: var(--color-white);
+  margin-bottom: 25px;
+}
+
+/* Gold Horizontal dividers */
+.gold-divider {
+  border: none;
+  height: 1px;
+  background-color: var(--color-white-dim);
+  margin: 0;
+  width: 100%;
+}
+
+/* Reusable section styling */
+section {
+  padding: 120px 8%;
+  position: relative;
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 80px 6%;
+  }
+}
